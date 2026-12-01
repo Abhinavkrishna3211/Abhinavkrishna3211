@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/abhinav-photo.jpg" width="140" height="140" alt="Portrait of Abhinav Krishna N" style="border-radius:50%">
+<img src="assets/abhinav-photo.jpg" width="140" height="140" alt="Portrait of Abhinav Krishna N">
 
 # Abhinav Krishna N
 
 **Edge AI and embedded systems that keep working outdoors, with no network.**
 
-Electronics and communication engineering student at Mar Athanasius College of Engineering (MACE), Kerala.
+Independent developer and maker in Kerala, India. Electronics and communication engineering graduate of Mar Athanasius College of Engineering (MACE).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F5148?style=flat-square)](https://abhinav-portfolio-kappa.vercel.app/)
 [![Hackster](https://img.shields.io/badge/Hackster-0F5148?style=flat-square)](https://www.hackster.io/abhinav123krish/projects)
