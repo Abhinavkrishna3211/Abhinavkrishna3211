@@ -6,7 +6,7 @@
 
 **Edge AI and embedded systems that keep working outdoors, with no network.**
 
-Independent developer and maker in Kerala, India. Electronics and communication engineering graduate of Mar Athanasius College of Engineering (MACE).
+Independent developer and maker in Kerala, India.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F5148?style=flat-square)](https://abhinav-portfolio-kappa.vercel.app/)
 [![Hackster](https://img.shields.io/badge/Hackster-0F5148?style=flat-square)](https://www.hackster.io/abhinav123krish/projects)
